@@ -20,7 +20,7 @@ export default function StageNavigation({ stage, allStages }: Props) {
     <>
       {/* Stage Navigation */}
       <section className="bg-white border-t border-gray-100 py-12 px-4">
-        <div className="max-w-5xl mx-auto">
+        <div className="max-w-[96em] mx-auto">
           <p className="text-center text-brand-grey text-xs uppercase tracking-widest font-semibold mb-8">
             Our Ecosystem
           </p>

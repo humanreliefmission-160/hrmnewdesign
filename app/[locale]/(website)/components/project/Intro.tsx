@@ -25,7 +25,7 @@ export default function Intro({ data }: { data?: IntroData }) {
 
   return (
     <section className="pt-16 pb-0 sm:py-16 px-6 md:px-12 lg:px-24">
-      <div className="max-w-285 mx-auto text-center">
+      <div className="max-w-[96em] mx-auto text-center">
         {data.sectionTag && (
           <span className="inline-block bg-purple/10 text-purple text-xs font-semibold tracking-widest uppercase px-4 py-1.5 rounded-sm mb-4">
             {data.sectionTag}
@@ -42,7 +42,7 @@ export default function Intro({ data }: { data?: IntroData }) {
           </div>
         )}
         {data.stats && (
-          <div className="mt-10 mb-20 max-w-285 flex flex-col sm:flex-row gap-6 justify-center align-center">
+          <div className="mt-10 mb-20 max-w-[96em] flex flex-col sm:flex-row gap-6 justify-center align-center">
             {data.stats.map((stat, idx) => (
               <div key={idx} className="bg-purple/5 rounded-sm py-6 px-4 border border-purple-100 flex flex-col items-center justify-center">
                 <p className="text-2xl font-bold text-purple sm:text-3xl">{stat.title}</p>

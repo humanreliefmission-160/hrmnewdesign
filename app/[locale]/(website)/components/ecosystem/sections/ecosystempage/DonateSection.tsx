@@ -333,7 +333,7 @@ export default function DonateSection({ stage, stageProjects }: Props) {
 
   return (
     <section className="bg-purple-dark py-16 px-6 md:px-12 lg:px-24">
-      <div className="max-w-6xl mx-auto">
+      <div className="max-w-[96em] mx-auto">
         {/* Section header */}
         <div className="text-center mb-12">
           <span className="inline-block bg-purple-light/50 text-brand-white text-xs font-semibold tracking-widest uppercase px-4 py-1.5 rounded-sm mb-3">

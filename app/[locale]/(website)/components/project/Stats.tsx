@@ -10,7 +10,7 @@ export default function Stats() {
     <section>
       <div className="bg-purple-dark">
         {/* Impact of Donating */}
-        <div className="px-8 py-14 text-brand-white text-center max-w-[1140px] mx-auto">
+        <div className="px-8 py-14 text-brand-white text-center max-w-[96em] mx-auto">
           <span className="inline-block bg-brand-white/10 text-white text-xs font-semibold tracking-widest uppercase px-4 py-1.5 rounded-sm mb-4">
             Impact of Donating
           </span>

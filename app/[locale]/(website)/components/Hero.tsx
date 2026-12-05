@@ -130,7 +130,7 @@ export default async function Hero() {
         <div className="absolute inset-0 bg-[linear-gradient(to_top,rgba(26,26,26,0.9)_10%,rgba(26,26,26,0.65)_40%,rgba(26,26,26,0.25)_60%,rgba(26,26,26,0.35)_100%)]" />
       </div>
 
-      <div className="flex-1 flex items-end text-white relative z-10 justify-items-start">
+      <div className="flex-1 flex items-end text-white relative z-10 justify-items-start max-w-[96em] w-full mx-auto">
         <div className="text-left">
           <h1 className="text-4xl md:text-6xl font-bold mb-2 font-body">{title}</h1>
           {subtext && <p className="text-xl md:text-2xl text-white/90">{subtext}</p>}

@@ -39,7 +39,7 @@ export default async function WhoWeAre() {
 
   return (
     <section className="px-6 md:px-12 lg:px-4 py-12 md:py-12 lg:py-4">
-      <div className="max-w-350 mx-auto">
+      <div className="max-w-[96em] mx-auto">
         <div className="grid grid-cols-1 md:grid-cols-2 gap-12 sm:gap-24 items-center">
           <div>
             <div className="inline-block bg-purple text-white font-bold text-[0.75rem] tracking-widest uppercase px-4 py-1.5 mb-4 rounded-sm">Our Story</div>

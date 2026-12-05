@@ -95,7 +95,7 @@ export default async function EcosystemDonationItemPage({
         display={false}
       />
 
-      <main className="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8 py-8 sm:py-24 mt-6">
+      <main className="mx-auto max-w-[96em] px-4 sm:px-6 lg:px-8 py-8 sm:py-24 mt-6">
         <div className="grid grid-cols-1 gap-10 lg:grid-cols-[1fr_1fr] lg:gap-14 xl:grid-cols-[55fr_45fr]">
           <div className="lg:sticky lg:top-24 lg:self-start">
             {/* Breadcrumb Bar */}

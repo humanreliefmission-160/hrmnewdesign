@@ -1,4 +1,4 @@
-﻿'use client';
+'use client';
 
 import { useState } from 'react';
 import { motion, AnimatePresence } from 'framer-motion';
@@ -255,7 +255,7 @@ export default function CookieBanner() {
         aria-label="Cookie consent banner"
         className="fixed bottom-0 left-0 right-0 z-9998 bg-white border-t-2 border-purple shadow-[0_-4px_30px_rgba(0,0,0,0.12)]"
       >
-        <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-4">
+        <div className="max-w-[96em] mx-auto px-4 sm:px-6 lg:px-8 py-4">
           <div className="flex flex-col sm:flex-row items-start sm:items-center gap-4">
             {/* Icon + text */}
             <div className="flex items-start gap-3 flex-1 min-w-0">

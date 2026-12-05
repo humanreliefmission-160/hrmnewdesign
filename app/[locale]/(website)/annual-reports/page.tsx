@@ -113,7 +113,7 @@ export default async function AnnualReportsPage() {
 
       {/* ── Content ──────────────────────────────────────────── */}
       <section className="bg-brand-white py-16 px-4 sm:px-6">
-        <div className="max-w-285 mx-auto">
+        <div className="max-w-[96em] mx-auto">
 
           {/* Intro paragraph */}
           {page.introText && (

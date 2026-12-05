@@ -46,7 +46,7 @@ export default function NewsletterForm() {
 
   return (
     <section className="bg-purple py-20 px-4 md:px-8">
-      <div className="max-w-[1140px] mx-auto">
+      <div className="max-w-[96em] mx-auto">
         <div
           className="inline-block bg-brand-white/15 text-brand-white font-bold text-[0.75rem] tracking-widest uppercase px-4 py-1.5 mb-4"
         >

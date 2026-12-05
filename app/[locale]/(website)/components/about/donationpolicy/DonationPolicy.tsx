@@ -27,7 +27,7 @@ export default function DonationPolicySection() {
       </div>
 
       {/* ── Policy detail card ──────────────────────────────────────── */}
-      <div className="max-w-5xl mx-auto px-6 -mt-8 relative z-20">
+      <div className="max-w-[96em] mx-auto px-6 -mt-8 relative z-20">
         <div className="bg-white rounded-sm shadow-lg border border-brand-lgrey p-8 sm:p-10">
           {/* Icon column */}
           <DonationIcon className="w-10 h10 text-purple mb-4" />
@@ -66,7 +66,7 @@ export default function DonationPolicySection() {
       </div>
 
       {/* ── Gift Aid explanation ─────────────────────────────────────── */}
-      <div className="max-w-5xl mx-auto px-6 mt-10">
+      <div className="max-w-[96em] mx-auto px-6 mt-10">
         <div className="rounded-sm border border-brand-lgrey bg-white p-8 sm:p-10">
           <GiftAidIcon className="w-20 h-10 text-purple mb-4" />
           <div className="flex-1">
@@ -116,7 +116,7 @@ export default function DonationPolicySection() {
       </div>
 
       {/* ── Funding Flow Diagram ─────────────────────────────────────── */}
-      <div className="max-w-5xl mx-auto px-6 mt-10 mb-8">
+      <div className="max-w-[96em] mx-auto px-6 mt-10 mb-8">
         <div className="rounded-sm border border-brand-lgrey bg-white p-8 sm:p-12 items-center">
           <h2 className="text-2xl font-bold text-purple text-left mb-2">
             How Administration Costs Are Funded

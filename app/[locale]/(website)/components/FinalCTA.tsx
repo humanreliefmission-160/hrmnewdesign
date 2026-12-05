@@ -4,7 +4,7 @@ import YellowCTA from './YellowCTA'
 export default function FinalCTA() {
   return (
     <section className="bg-purple-dark py-20 px-4 md:px-8 text-start">
-      <div className="max-w-[1140px] mx-auto">
+      <div className="max-w-[96em] mx-auto">
         <h2 className="font-body text-4xl md:text-5xl font-bold text-brand-white mb-4">
           Be the change you wish
           <br />
@@ -19,4 +19,4 @@ export default function FinalCTA() {
       </div>
     </section>
   )
-}
+}

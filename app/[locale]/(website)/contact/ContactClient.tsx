@@ -194,7 +194,7 @@ export default function ContactClient() {
       />
 
       <section className="py-10 sm:py-20 px-4 md:px-8 bg-brand-white">
-        <div className="max-w-285 mx-auto">
+        <div className="max-w-[96em] mx-auto">
           <div className="grid grid-cols-1 md:grid-cols-[1fr_1.5fr] gap-8 mt-3 sm:mt-12 items-start">
             <div>
               <div className="bg-brand-white p-8 rounded-sm shadow-card border border-brand-lgrey">

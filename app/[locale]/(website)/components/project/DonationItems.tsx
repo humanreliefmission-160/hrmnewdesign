@@ -113,7 +113,7 @@ function SingleDonationItemForm({
   };
 
   return (
-    <div className="p-8 md:p-10 shadow-lg shadow-purple/25 bg-brand-white rounded-sm max-w-285 mx-auto text-brand-black w-full">
+    <div className="p-8 md:p-10 shadow-lg shadow-purple/25 bg-brand-white rounded-sm max-w-[96em] mx-auto text-brand-black w-full">
       {/* Title & Subtext */}
       <div className="mb-6">
         <h3 className="text-2xl sm:text-4xl font-bold text-brand-black mb-2 font-body leading-tight">
@@ -379,7 +379,7 @@ export default function DonationItems({
 
   return (
     <section className="bg-purple-dark py-16 px-6 md:px-12 lg:px-24">
-      <div className="max-w-285 mx-auto">
+      <div className="max-w-[96em] mx-auto">
         <div className="text-center mb-12">
           {data.sectionTag && (
             <span className="inline-block bg-purple-light/50 text-brand-white text-xs font-semibold tracking-widest uppercase px-4 py-1.5 rounded-sm mb-3">

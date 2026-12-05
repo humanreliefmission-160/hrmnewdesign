@@ -16,8 +16,8 @@ export default function CaseStudySection({ stage }: Props) {
       : null;
 
   return (
-    <section className="bg-brand-white/50 py-8 sm:py-16 px-6 md:px-12 lg:px-24 shadow-lg my-12 max-w-285 mx-3 sm:mx-auto rounded-sm">
-      <div className="max-w-6xl mx-auto">
+    <section className="bg-brand-white/50 py-8 sm:py-16 px-6 md:px-12 lg:px-24 shadow-lg my-12 max-w-[96em] mx-3 sm:mx-auto rounded-sm">
+      <div className="max-w-[96em] mx-auto">
         {/* Header */}
         <div className="text-center mb-12">
           <span className="inline-block bg-purple/10 text-purple text-xs font-semibold tracking-widest uppercase px-4 py-1.5 rounded-sm mb-3">

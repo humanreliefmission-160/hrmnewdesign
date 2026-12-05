@@ -18,7 +18,7 @@ interface ProjectsGridProps {
 export default function ProjectsGrid({ projects }: ProjectsGridProps) {
   return (
     <section className="py-20 px-4 md:px-8 bg-brand-white">
-      <div className="max-w-285 mx-auto">
+      <div className="max-w-[96em] mx-auto">
         <div className="flex flex-wrap items-end justify-between gap-4 mb-4">
           <div>
             <div className="inline-block bg-purple-faint text-purple font-bold text-[0.75rem] tracking-widest uppercase px-4 py-1.5 mb-4">How To Help</div>
@@ -30,7 +30,7 @@ export default function ProjectsGrid({ projects }: ProjectsGridProps) {
           <YellowCTA text="Support a Project" href="/projects" />
         </div>
 
-        <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6 mt-12">
+        <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-6 mt-12">
           {projects && projects.length > 0 ? (
             projects.map((project) => {
               const base = project.headerImage?.asset

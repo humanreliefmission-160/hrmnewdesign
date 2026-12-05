@@ -31,7 +31,7 @@ export default async function Impact() {
 
   return (
     <section className="py-20 px-4 md:px-8 bg-brand-white">
-      <div className="max-w-[1140px] mx-auto">
+      <div className="max-w-[96em] mx-auto">
         <div className="inline-block bg-purple-faint text-purple font-bold text-[0.75rem] tracking-widest uppercase px-4 py-1.5 mb-4">
           {sectionTitle}
         </div>

@@ -100,7 +100,7 @@ export default async function ProjectsPage() {
       {/* <ProjectPageVideo /> */}
 
       <section className="py-20 px-4 md:px-8 bg-brand-white">
-        <div className="max-w-285 mx-auto">
+        <div className="max-w-[96em] mx-auto">
           {/* Projects */}
           {!projects || projects.length === 0 ? (
             <p className="text-brand-grey text-center py-20">

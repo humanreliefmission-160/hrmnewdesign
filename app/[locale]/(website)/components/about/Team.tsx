@@ -1,7 +1,7 @@
 export default function Team() {
 	return (
 		<section className="py-20 px-4 md:px-8 bg-brand-white">
-			<div className="max-w-[1140px] mx-auto">
+			<div className="max-w-[96em] mx-auto">
 				<div className="inline-block bg-purple-faint text-purple font-bold text-[0.75rem] tracking-widest uppercase px-4 py-1.5 mb-4">The People Behind It</div>
 				<h2 className="text-3xl md:text-5xl font-bold text-brand-black mb-4 leading-tight">Our Leadership Team</h2>
 				<p className="text-[1.05rem] text-brand-grey leading-[1.7] max-w-[600px] mb-12">

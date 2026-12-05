@@ -41,7 +41,7 @@ export default function IntroSection({ stage }: Props) {
 
 	return (
 		<section className="pt-16 pb-0 sm:py-16 px-6 md:px-12 lg:px-24">
-			<div className="max-w-5xl mx-auto">
+			<div className="max-w-[96em] mx-auto">
 				{/* Eyebrow + Heading */}
 				<div className="text-center mb-14">
 					<span className="inline-block bg-purple/10 text-purple text-xs font-semibold tracking-widest uppercase px-4 py-1.5 rounded-sm mb-4">
@@ -53,7 +53,7 @@ export default function IntroSection({ stage }: Props) {
 				</div>
 
 				{/* Stats Row */}
-				<div className="grid grid-cols-2 md:grid-cols-3 gap-6 mb-16 max-w-5xl mx-auto align-middle">
+				<div className="grid grid-cols-2 md:grid-cols-3 gap-6 mb-16 max-w-[96em] mx-auto align-middle">
 					{stats.map((stat: any, i: number) => {
 						const value = stat.figure || stat.value || "";
 						const label = stat.subtext || stat.label || "";
