@@ -111,7 +111,7 @@ export default async function PolicyPage({ params }: PolicyPageProps) {
 
       {/* ── Policy Content ────────────────────────────────────── */}
       <section className="bg-brand-white py-16 px-4 sm:px-6">
-        <div className="max-w-285 mx-auto">
+        <div className="max-w-[96em] mx-auto">
 
           {/* Rich Text Body */}
           {data.body && data.body.length > 0 ? (

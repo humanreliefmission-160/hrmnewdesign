@@ -136,7 +136,7 @@ export default function DonationOptions({ item, projectName, projectSlug }: Dona
       )}
 
       {/* ── Donation Section ────────────────────────────────────────── */}
-      <div className="mt-10 p-10 shadow shadow-purple/25 bg-brand-white max-w-285">
+      <div className="mt-10 p-10 shadow shadow-purple/25 bg-brand-white max-w-[96em]">
         <div>
           <h3 className="text-lg font-bold text-brand-black mb-3">
             Donate Now

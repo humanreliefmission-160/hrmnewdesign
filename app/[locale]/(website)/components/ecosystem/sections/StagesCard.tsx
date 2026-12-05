@@ -23,7 +23,7 @@ export default function StagesCard({ stages }: { stages?: StageItem[] }) {
 
   return (
     <section className="bg-purple-faint/50 py-16 px-4 border-t border-gray-100">
-      <div className="max-w-7xl mx-auto">
+      <div className="max-w-[96em] mx-auto">
         <div className="text-center mb-10">
           <span className="inline-block bg-purple-faint text-purple text-xs font-bold uppercase tracking-widest px-4 py-1.5 rounded-sm mb-4">
             Explore All Stages

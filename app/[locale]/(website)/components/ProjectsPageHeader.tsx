@@ -119,8 +119,8 @@ export default function ProjectsPageHeader({
       <div className="flex flex-col-reverse md:flex-row bg-purple-dark text-brand-white lg:shadow-xl relative z-10 w-full sm:shadow-none sm:pt-0">
         {/* Left Content Half */}
         <div className="w-full md:w-[50%] flex justify-end">
-          {/* Inner container to align with max-w grid, 570px + some padding */}
-          <div className="w-full max-w-150 px-6 py-12 md:px-8 md:py-24 lg:py-32 xl:pl-0 flex flex-col items-start text-left">
+          {/* Inner container to align with max-w grid, half of 96em on desktop */}
+          <div className="w-full max-w-150 md:max-w-[48em] px-6 py-12 md:px-8 md:py-24 lg:py-32 flex flex-col items-start text-left">
             <div className="text-[0.75rem] font-bold tracking-widest uppercase mb-2 text-brand-white">
               <Link href="/projects" className="hover:text-brand-lgrey/50 transition-colors">
                 {categoryLabel}
@@ -257,7 +257,7 @@ export default function ProjectsPageHeader({
 
       {/* Breadcrumb Bar */}
       <div className="bg-brand-white border-b border-purple-faint py-3.5">
-        <div className="max-w-7xl mx-auto md:px-8 flex items-center justify-center md:justify-start gap-2 text-[0.75rem] font-bold tracking-widest uppercase text-purple-faint">
+        <div className="max-w-[96em] mx-auto md:px-8 flex items-center justify-center md:justify-start gap-2 text-[0.75rem] font-bold tracking-widest uppercase text-purple-faint">
           {breadcrumbLinks.map((link, idx) => {
             const isLast = idx === breadcrumbLinks.length - 1;
             return (

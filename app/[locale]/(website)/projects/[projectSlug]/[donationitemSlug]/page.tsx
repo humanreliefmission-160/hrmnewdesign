@@ -86,7 +86,7 @@ export default async function DonationItemPage({
         display={false}
       />
 
-      <main className="mx-auto max-w-285 px-4 sm:px-6 lg:px-8 py-8 sm:py-16 mt-6">
+      <main className="mx-auto max-w-[96em] px-4 sm:px-6 lg:px-8 py-8 sm:py-16 mt-6">
         <div className="flex flex-col gap-10">
 
           {/* Breadcrumb Bar */}

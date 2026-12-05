@@ -65,7 +65,7 @@ export default function LastMonthImpact({ data }: Props) {
 
   return (
     <section className="bg-white w-full pt-16 pb-20 px-4 sm:px-8 lg:px-16">
-      <div className="max-w-6xl mx-auto">
+      <div className="max-w-[96em] mx-auto">
 
         {/* ── Header Block ── */}
         <div className="flex flex-col sm:flex-row sm:items-end sm:justify-between gap-4 mb-10">

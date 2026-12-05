@@ -52,7 +52,7 @@ export default function Navbar({ navItems = [] }: NavbarProps) {
   return (
     <>
       <nav className="border-none relative z-1000 h-full bg-purple">
-        <div className="max-w-285 lg:mx-auto px-4 flex items-center justify-between h-17.5">
+        <div className="max-w-[96em] lg:mx-auto px-6 sm:px-6 lg:px-8 flex items-center justify-between h-17.5">
 
           {/* Logo */}
           <Link
@@ -106,8 +106,7 @@ export default function Navbar({ navItems = [] }: NavbarProps) {
                             href={resolveHref(sub)}
                             target={sub.isExternal ? "_blank" : undefined}
                             rel={sub.isExternal ? "noopener noreferrer" : undefined}
-                            className="block px-4 py-2 text-sm text-brand-black hover:text-purple hover:bg-purple/5 transition-colors no-underline"
-                          >
+                            className="block px-4 py-2 text-sm text-brand-black hover:text-purple hover:bg-purple/5 transition-colors no-underline">
                             {sub.label}
                           </Link>
                         </li>
