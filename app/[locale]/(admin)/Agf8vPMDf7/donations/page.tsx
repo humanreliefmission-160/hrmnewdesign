@@ -17,4 +17,4 @@ export default async function DonationsPage({
 
   const donations = await getDonations();
   return <DonationsClient donations={donations} />;
-}
+} 
